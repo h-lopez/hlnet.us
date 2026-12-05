@@ -7,11 +7,11 @@ enable_related_content: false
 search_title: ''
 default_date_format: '%Y-%m-%d '
 menu:
-- - /home
+- - Home
   - index.html
-- - /contact
+- - Contact
   - contact.html
-- - /about
+- - About
   - about.html
 extra:
   colormodetoggle: true

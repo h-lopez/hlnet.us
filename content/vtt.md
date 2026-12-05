@@ -1,7 +1,6 @@
-### FoundryVTT
-Available instances
-| Instance | Version | Status | Available rulesets |
-| :--- | :---: | :---: | ---: |
-| [instance1-denali] | v14 | Online | <ul><li>Cyberpunk 2020</li><li>DnD 5e</li></ul> |
-| [instance2-acadia] | v14 | Online | <ul><li>Cyberpunk 2020</li><li>DnD 5e</li></ul> |
-| [instance3-sonora] | v14 | Online | <ul><li>Cyberpunk 2020</li><li>DnD 5e</li></ul> |
+### VTT Instances
+| Instance | Version | Status |
+| :--- | :---: | ---: |
+| [instance1-denali] | FoundryVTT v14 | Online |
+| [instance2-acadia] | FoundryVTT v14 | Online |
+| [instance3-sonora] | FoundryVTT v14 | Online |

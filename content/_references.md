@@ -7,7 +7,7 @@
 
 [Plex]: https://plex.hlnet.us
 [Requests]: https://requests.hlnet.us
-[VTT]: vtt
+[VTT]: vtt.html
 
 [AlmaLinux]: https://almalinux.org/
 [Podman]: https://podman.io/

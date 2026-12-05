@@ -10,9 +10,9 @@ menu:
 - - Home
   - /
 - - Contact
-  - contact
+  - contact.html
 - - About
-  - about
+  - about.html
 extra:
   colormodetoggle: true
   colorscheme: one

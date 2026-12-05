@@ -8,11 +8,11 @@ search_title: ''
 default_date_format: '%Y-%m-%d '
 menu:
 - - Home
-  - index.html
+  - /
 - - Contact
-  - contact.html
+  - contact
 - - About
-  - about.html
+  - about
 extra:
   colormodetoggle: true
   colorscheme: one

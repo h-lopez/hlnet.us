@@ -9,11 +9,11 @@
 [Requests]: https://requests.hlnet.us
 
 [VTT]: vtt.html
-[instance1-denali]: https://denali.hlnet.us/
-[instance2-acadia]: https://acadia.hlnet.us/
-[instance3-sonora]: https://sonora.hlnet.us/
+[instance1-denali]: https://denali.vtt.hlnet.us
+[instance2-acadia]: https://acadia.vtt.hlnet.us
+[instance3-sonora]: https://sonora.vtt.hlnet.us
 
-[AlmaLinux]: https://almalinux.org/
-[Podman]: https://podman.io/
+[AlmaLinux]: https://almalinux.org
+[Podman]: https://podman.io
 [Proxmox-VE]: https://www.proxmox.com/en/products/proxmox-virtual-environment/overview
-[VyOS]: https://vyos.net/
+[VyOS]: https://vyos.net

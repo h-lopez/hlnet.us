@@ -1,9 +1,7 @@
 name: HLnet
 https: null
-footer: fuck ICE
-# enable_toolbar: true
 pagination: 10
-pages_title: WTF
+url: https://hlnet.us
 enable_search: false
 enable_related_content: false
 search_title: ''
@@ -11,15 +9,22 @@ default_date_format: '%Y-%m-%d '
 menu:
 - - /home
   - index.html
-- - /status
-  - https://status.hlnet.us
 - - /contact
   - contact.html
 - - /about
   - about.html
 extra:
-  colorscheme: solarized
-toc: true
+  colormodetoggle: true
+  colorscheme: one
+  colorscheme_toggle: true
+toc: false
 source_repository: null
 theme: null
-url: https://hlnet.us
+show_next_prev_links: false
+tagline: Powered by Open-Source
+build_sitemap: false
+publish_md: false
+publish_urls_json: false
+enable_shortcodes: false
+code_highlight:
+  enabled: false
